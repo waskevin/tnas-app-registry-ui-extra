@@ -1,0 +1,8 @@
+services:
+  app:
+    image: joxit/docker-registry-ui:2.6.0
+    ports:
+      - "80"
+    volumes:
+      - ./app-data:/data
+    restart: unless-stopped
